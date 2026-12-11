@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>الملخصات والمواد | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link " href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link " href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link " href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link active" href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link " href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> الملخصات والمواد</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="page-intro"><span class="eyebrow">مصادرك الدراسية</span><h1>الملخصات والمواد</h1><p>كل ملفاتك وملخصاتك الدراسية في مكتبة واحدة.</p></section>
+<section class="materials-welcome panel"><div><span class="eyebrow">مكتبة College Hub</span><h2>تعلّم وراجع بطريقتك</h2><p>استكشف الملفات التي شاركها زملاؤك وأضف مواردك المفيدة.</p><button class="btn-primary" id="uploadDemo">＋ إضافة مادة</button></div><div class="library-art">▤</div></section>
+<div class="toolbar"><div class="search-wrap"><span>⌕</span><input class="field" placeholder="ابحث في الملفات..." data-filter=".material-row"></div><select class="field" id="materialFilter"><option value="all">كل الأنواع</option><option value="pdf">PDF</option><option value="doc">Word</option><option value="ppt">PowerPoint</option></select></div>
+<section class="panel"><div class="panel-head"><h2>أحدث الملفات</h2><span class="muted">12 ملفاً متاحاً</span></div><div class="material-list">
+<div class="material-row" data-type="pdf"><div class="file-icon pdf">PDF</div><div class="resource-info"><b>ملخص قواعد البيانات - الفصل الأول</b><small>قواعد البيانات · أحمد علي · 2.4 MB</small></div><span class="soft-badge">PDF</span><button class="icon-btn" aria-label="تنزيل">↓</button></div>
+<div class="material-row" data-type="doc"><div class="file-icon doc">DOC</div><div class="resource-info"><b>أسئلة مراجعة تطوير الويب</b><small>تطوير الويب · مريم أحمد · 860 KB</small></div><span class="soft-badge">Word</span><button class="icon-btn" aria-label="تنزيل">↓</button></div>
+<div class="material-row" data-type="ppt"><div class="file-icon ppt">PPT</div><div class="resource-info"><b>مقدمة هندسة البرمجيات</b><small>هندسة البرمجيات · د. محمود · 5.1 MB</small></div><span class="soft-badge">PowerPoint</span><button class="icon-btn" aria-label="تنزيل">↓</button></div>
+<div class="material-row" data-type="pdf"><div class="file-icon pdf">PDF</div><div class="resource-info"><b>ملخص أساسيات البرمجة</b><small>مبادئ البرمجة · يوسف حازم · 1.8 MB</small></div><span class="soft-badge">PDF</span><button class="icon-btn" aria-label="تنزيل">↓</button></div>
+</div></section>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>

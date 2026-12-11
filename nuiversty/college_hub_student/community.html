@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>المجتمع والدردشة | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link active" href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link " href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link " href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link " href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link " href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> المجتمع والدردشة</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="page-intro"><span class="eyebrow">تواصل وتشارك</span><h1>المجتمع والدردشة</h1><p>شارك أفكارك وتواصل مع زملائك في الكلية.</p></section>
+<div class="community-layout"><section class="main-column">
+  <form class="panel post-composer" id="postForm"><div class="composer-top"><div class="avatar">Y</div><textarea id="postText" placeholder="بماذا تفكر؟ شارك معلومة أو اسأل زملاءك..." required></textarea></div><div class="composer-bottom"><span>✦ مجتمع College Hub</span><button class="btn-primary" type="submit">نشر المشاركة</button></div></form>
+  <div id="posts">
+    <article class="panel post"><div class="post-author"><div class="avatar purple-avatar">M</div><div><b>مريم أحمد</b><small>طالبة · منذ 20 دقيقة</small></div><span class="post-tag">قواعد البيانات</span></div><p>هل حد عنده ملخص للمحاضرة الأخيرة في قواعد البيانات؟ محتاجة أراجع جزء العلاقات.</p><div class="post-actions"><button class="like-btn">♡ إعجاب <span>12</span></button><button class="comment-btn">◌ تعليق</button></div></article>
+    <article class="panel post"><div class="post-author"><div class="avatar green-avatar">A</div><div><b>أحمد علي</b><small>طالب · منذ ساعة</small></div><span class="post-tag">تطوير الويب</span></div><p>رفعت ملخص جديد لمادة تطوير تطبيقات الويب في قسم الملخصات والمواد. بالتوفيق للجميع!</p><div class="post-actions"><button class="like-btn">♡ إعجاب <span>8</span></button><button class="comment-btn">◌ تعليق</button></div></article>
+  </div></section>
+  <aside class="panel chat-sidebar"><div class="panel-head"><h2>المحادثات</h2><span class="online-dot">متصل</span></div><input class="field chat-search" placeholder="ابحث عن زميل..." data-filter=".chat-person"><div class="chat-person"><div class="avatar purple-avatar">M</div><div><b>محمد جابر</b><small>تمام، شكراً ليك</small></div><time>11:42</time></div><div class="chat-person"><div class="avatar green-avatar">S</div><div><b>سارة محمود</b><small>بعتلك الملف</small></div><time>10:15</time></div><div class="chat-person"><div class="avatar orange-avatar">O</div><div><b>عمر خالد</b><small>نشوفك في المحاضرة</small></div><time>أمس</time></div><div class="chat-placeholder">اختر محادثة لبدء التواصل</div></aside></div>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>

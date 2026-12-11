@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>المحاضرات الدراسية | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link " href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link " href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link " href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link " href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link active" href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> المحاضرات الدراسية</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="page-intro"><span class="eyebrow">تعلم في أي وقت</span><h1>المحاضرات الدراسية</h1><p>تابع محاضراتك وسجل تقدمك الدراسي.</p></section>
+<div class="toolbar"><div class="search-wrap"><span>⌕</span><input class="field" placeholder="ابحث عن محاضرة..." data-filter=".lecture-card"></div><select class="field" id="lectureFilter"><option value="all">كل المحاضرات</option><option value="upcoming">قادمة</option><option value="recorded">مسجلة</option></select></div>
+<section class="lecture-list">
+<article class="panel lecture-card" data-status="recorded"><div class="lecture-thumb thumb-cyan">▶</div><div class="lecture-info"><span class="soft-badge completed">محاضرة مسجلة</span><h2>مقدمة في قواعد البيانات</h2><p>قواعد البيانات · د. أحمد محمد</p><small>الأسبوع الأول · 45 دقيقة</small></div><button class="btn-outline" data-toast="هذه نسخة تجريبية، أضف رابط المحاضرة لاحقاً.">عرض المحاضرة</button></article>
+<article class="panel lecture-card" data-status="recorded"><div class="lecture-thumb thumb-purple">▶</div><div class="lecture-info"><span class="soft-badge completed">محاضرة مسجلة</span><h2>أساسيات HTML و CSS</h2><p>تطوير تطبيقات الويب · م. سارة علي</p><small>الأسبوع الثاني · 58 دقيقة</small></div><button class="btn-outline" data-toast="هذه نسخة تجريبية، أضف رابط المحاضرة لاحقاً.">عرض المحاضرة</button></article>
+<article class="panel lecture-card" data-status="upcoming"><div class="lecture-thumb thumb-green">◷</div><div class="lecture-info"><span class="soft-badge">محاضرة قادمة</span><h2>تصميم قواعد البيانات ERD</h2><p>قواعد البيانات · د. أحمد محمد</p><small>السبت القادم · 09:00 صباحاً</small></div><button class="btn-outline" data-toast="موعد المحاضرة القادمة ظاهر في الجدول الدراسي.">التفاصيل</button></article>
+</section>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>

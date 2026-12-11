@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>الرئيسية | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link active" href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link " href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link " href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link " href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link " href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link " href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> الرئيسية</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="welcome-row">
+  <div><span class="eyebrow">مساحة الطالب</span><h1>مرحباً بعودتك، يوسف 👋</h1><p>تابع رحلتك الأكاديمية وكل ما تحتاجه في مكان واحد.</p></div>
+  <div class="date-chip" id="todayDate">اليوم</div>
+</section>
+<section class="stats-grid">
+  <article class="stat-card"><div class="stat-icon cyan">◷</div><div><span>نسبة الحضور</span><strong>92%</strong><small class="positive">ممتاز · هذا الفصل</small></div><div class="ring" style="--progress:92"><b>92%</b></div></article>
+  <article class="stat-card"><div class="stat-icon purple">▤</div><div><span>المقررات المسجلة</span><strong>12</strong><small>مقرر دراسي</small></div><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div></article>
+  <article class="stat-card"><div class="stat-icon green">▣</div><div><span>المحاضرات المكتملة</span><strong>24 <small>/ 32</small></strong><small>هذا الفصل الدراسي</small></div><div class="progress"><i style="width:75%"></i></div></article>
+  <article class="stat-card"><div class="stat-icon orange">♧</div><div><span>المستوى الدراسي</span><strong>02</strong><small>الفرقة الثانية</small></div><div class="stat-decoration">✦</div></article>
+</section>
+<section class="content-grid">
+  <article class="panel materials-panel"><div class="panel-head"><div><span class="eyebrow">مكتبة الطالب</span><h2>أحدث الملخصات والمواد</h2></div><a href="materials.html" class="text-link">عرض الكل ←</a></div>
+    <div class="resource-list">
+      <div class="resource"><div class="file-icon pdf">PDF</div><div class="resource-info"><b>ملخص قواعد البيانات</b><small>د. أحمد محمد · منذ ساعتين</small></div><button class="icon-btn" aria-label="تحميل">↓</button></div>
+      <div class="resource"><div class="file-icon doc">DOC</div><div class="resource-info"><b>مراجعة تطوير الويب</b><small>ملخص المحاضرات · أمس</small></div><button class="icon-btn" aria-label="تحميل">↓</button></div>
+      <div class="resource"><div class="file-icon ppt">PPT</div><div class="resource-info"><b>مقدمة هندسة البرمجيات</b><small>مشاركة من زميل · منذ يومين</small></div><button class="icon-btn" aria-label="تحميل">↓</button></div>
+    </div>
+  </article>
+  <article class="panel schedule-panel"><div class="panel-head"><div><span class="eyebrow">نظرة سريعة</span><h2>جدول اليوم</h2></div><a href="timetable.html" class="text-link">الجدول الكامل ←</a></div>
+    <div class="timeline"><div class="time">09:00</div><div class="time-event cyan-event"><b>قواعد البيانات</b><small>د. أحمد محمد · قاعة 204</small></div><div class="time">11:00</div><div class="time-event purple-event"><b>تطوير تطبيقات الويب</b><small>م. سارة علي · معمل 3</small></div><div class="time">13:00</div><div class="time-event green-event"><b>هندسة البرمجيات</b><small>د. محمود حسن · قاعة 105</small></div></div>
+  </article>
+</section>
+<section class="bottom-grid">
+  <article class="panel"><div class="panel-head"><div><span class="eyebrow">متابعة الدراسة</span><h2>إنجازاتي هذا الأسبوع</h2></div><span class="soft-badge">هذا الأسبوع</span></div><div class="empty-chart"><div class="chart-bars"><i style="height:42%"></i><i style="height:68%"></i><i style="height:54%"></i><i style="height:88%"></i><i style="height:62%"></i><i style="height:96%"></i><i style="height:73%"></i></div><div class="chart-labels"><span>س</span><span>ح</span><span>ن</span><span>ث</span><span>ر</span><span>خ</span><span>ج</span></div></div></article>
+  <article class="panel"><div class="panel-head"><div><span class="eyebrow">ابقَ على اطلاع</span><h2>آخر الإشعارات</h2></div><span class="notification-count">2 جديد</span></div><div class="notice"><span class="notice-icon">♢</span><div><b>تم إضافة ملخص جديد</b><small>ملخص قواعد البيانات متاح الآن.</small></div><time>10:30 ص</time></div><div class="notice"><span class="notice-icon green">✓</span><div><b>تحديث موعد محاضرة</b><small>تم تحديث قاعة محاضرة الويب.</small></div><time>أمس</time></div></article>
+</section>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>

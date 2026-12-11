@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>المقررات الدراسية | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link " href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link " href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link active" href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link " href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link " href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> المقررات الدراسية</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="page-intro"><span class="eyebrow">خطتك الأكاديمية</span><h1>المقررات الدراسية</h1><p>استكشف مقرراتك وتابع تقدمك في كل مادة.</p></section>
+<div class="toolbar"><div class="search-wrap"><span>⌕</span><input class="field" placeholder="ابحث عن مقرر..." data-filter=".course-card"></div><select class="field" id="courseFilter"><option value="all">كل المقررات</option><option value="active">قيد الدراسة</option><option value="done">مكتمل</option></select></div>
+<section class="course-grid">
+<article class="panel course-card" data-status="active"><div class="course-cover cover-cyan"><span>DB</span><small>CS 204</small></div><div class="course-body"><span class="soft-badge">قيد الدراسة</span><h2>قواعد البيانات</h2><p>د. أحمد محمد</p><div class="course-meta"><span>◷ 3 ساعات</span><span>▣ 8 محاضرات</span></div><div class="progress"><i style="width:72%"></i></div><small class="muted">التقدم في المقرر <b>72%</b></small><a href="lectures.html" class="btn-outline full-btn">عرض المحاضرات</a></div></article>
+<article class="panel course-card" data-status="active"><div class="course-cover cover-purple"><span>WEB</span><small>CS 210</small></div><div class="course-body"><span class="soft-badge">قيد الدراسة</span><h2>تطوير تطبيقات الويب</h2><p>م. سارة علي</p><div class="course-meta"><span>◷ 4 ساعات</span><span>▣ 10 محاضرات</span></div><div class="progress"><i style="width:58%"></i></div><small class="muted">التقدم في المقرر <b>58%</b></small><a href="lectures.html" class="btn-outline full-btn">عرض المحاضرات</a></div></article>
+<article class="panel course-card" data-status="active"><div class="course-cover cover-green"><span>SE</span><small>CS 220</small></div><div class="course-body"><span class="soft-badge">قيد الدراسة</span><h2>هندسة البرمجيات</h2><p>د. محمود حسن</p><div class="course-meta"><span>◷ 3 ساعات</span><span>▣ 6 محاضرات</span></div><div class="progress"><i style="width:83%"></i></div><small class="muted">التقدم في المقرر <b>83%</b></small><a href="lectures.html" class="btn-outline full-btn">عرض المحاضرات</a></div></article>
+<article class="panel course-card" data-status="done"><div class="course-cover cover-orange"><span>ENG</span><small>HU 101</small></div><div class="course-body"><span class="soft-badge completed">مكتمل</span><h2>اللغة الإنجليزية</h2><p>د. منى إبراهيم</p><div class="course-meta"><span>◷ ساعتان</span><span>▣ 8 محاضرات</span></div><div class="progress"><i style="width:100%"></i></div><small class="muted">التقدم في المقرر <b>100%</b></small><a href="lectures.html" class="btn-outline full-btn">عرض المحاضرات</a></div></article>
+</section>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1428">
+  <title>الجدول الدراسي | College Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="index.html"><span class="brand-mark">C</span><span><b>College Hub</b><small>Student Portal</small></span></a>
+    <div class="side-label">القائمة الرئيسية</div>
+    <nav class="nav-menu"><a class="nav-link " href="index.html"><span class="nav-icon">⌂</span><span>الرئيسية</span></a>
+<a class="nav-link " href="community.html"><span class="nav-icon">◌</span><span>المجتمع والدردشة</span></a>
+<a class="nav-link active" href="timetable.html"><span class="nav-icon">▦</span><span>الجدول الدراسي</span></a>
+<a class="nav-link " href="courses.html"><span class="nav-icon">▤</span><span>المقررات</span></a>
+<a class="nav-link " href="materials.html"><span class="nav-icon">▧</span><span>الملخصات والمواد</span></a>
+<a class="nav-link " href="lectures.html"><span class="nav-icon">▷</span><span>المحاضرات</span></a></nav>
+    <div class="sidebar-spacer"></div>
+    <div class="help-card"><span>✦</span><b>هل تحتاج إلى مساعدة؟</b><small>تواصل مع الدعم الأكاديمي.</small><a href="community.html">تواصل معنا ←</a></div>
+    <div class="profile-mini"><div class="avatar">Y</div><div><b>Youssef Hazem</b><small>طالب · الفرقة الثانية</small></div><button class="more-btn" data-toast="قائمة الحساب التجريبية">⋯</button></div>
+  </aside>
+  <main class="main-area">
+    <header class="topbar"><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button><div class="breadcrumb">College Hub <span>/</span> الجدول الدراسي</div>
+      <div class="top-actions"><label class="top-search"><span>⌕</span><input placeholder="ابحث في المنصة..." id="globalSearch"></label><button class="top-icon" data-toast="لا توجد إشعارات جديدة">♧<i></i></button><div class="top-user"><div class="avatar">Y</div><span><b>Youssef Hazem</b><small>طالب</small></span></div></div>
+    </header>
+    <div class="page-content">
+<section class="page-intro"><span class="eyebrow">نظّم وقتك</span><h1>الجدول الدراسي</h1><p>تابع مواعيد محاضراتك طوال الأسبوع.</p></section>
+<section class="panel"><div class="panel-head"><div><h2>جدول المحاضرات الأسبوعي</h2><small class="muted">الفرقة الثانية · الفصل الدراسي الحالي</small></div><button class="btn-outline" onclick="window.print()">طباعة الجدول ⤓</button></div>
+<div class="table-wrap"><table class="schedule-table"><thead><tr><th>اليوم</th><th>09:00 - 11:00</th><th>11:00 - 13:00</th><th>13:00 - 15:00</th></tr></thead><tbody>
+<tr><th>السبت</th><td><span class="class-chip cyan-event">قواعد البيانات<small>قاعة 204</small></span></td><td><span class="class-chip purple-event">تطوير الويب<small>معمل 3</small></span></td><td class="free-cell">—</td></tr>
+<tr><th>الأحد</th><td class="free-cell">—</td><td><span class="class-chip green-event">هندسة البرمجيات<small>قاعة 105</small></span></td><td><span class="class-chip orange-event">لغة إنجليزية<small>قاعة 202</small></span></td></tr>
+<tr><th>الاثنين</th><td><span class="class-chip purple-event">تطوير الويب<small>معمل 3</small></span></td><td class="free-cell">—</td><td><span class="class-chip cyan-event">قواعد البيانات<small>قاعة 204</small></span></td></tr>
+<tr><th>الثلاثاء</th><td><span class="class-chip orange-event">رياضيات<small>قاعة 101</small></span></td><td><span class="class-chip green-event">هندسة البرمجيات<small>قاعة 105</small></span></td><td class="free-cell">—</td></tr>
+<tr><th>الأربعاء</th><td class="free-cell">—</td><td><span class="class-chip cyan-event">قواعد البيانات<small>قاعة 204</small></span></td><td><span class="class-chip purple-event">تطوير الويب<small>معمل 3</small></span></td></tr>
+</tbody></table></div><div class="table-legend"><span><i class="dot cyan"></i> محاضرة نظرية</span><span><i class="dot purple"></i> معمل عملي</span><span><i class="dot green"></i> نشاط دراسي</span></div></section>
+
+      <footer class="footer">© 2026 College Hub <span>بوابتك الأكاديمية، في مكان واحد</span></footer>
+    </div>
+  </main>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>
